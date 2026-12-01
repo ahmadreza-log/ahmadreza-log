@@ -127,9 +127,9 @@ GDScript                 1 repo              ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
 <!--START_SECTION:dev-jokes-->
 
-> Code is like humor.
+> Question: What's the object-oriented way to become wealthy?
 >
-> When you have to explain it, it’s bad.
+> Answer: Inheritance.
 
 > — ahmadreza-log
 
