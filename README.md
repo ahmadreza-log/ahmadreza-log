@@ -127,9 +127,9 @@ GDScript                 1 repo              ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
 <!--START_SECTION:dev-jokes-->
 
-> Question: What is a developer's favorite country song?
+> Question: What's the object-oriented way to become wealthy?
 >
-> Answer: Hello World - by Lady Antebellum
+> Answer: Inheritance.
 
 > — ahmadreza-log
 
